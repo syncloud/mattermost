@@ -6,9 +6,9 @@ cd "$DIR"
 ARTIFACT_SUBDIR=$1
 SPEC=$2
 
-export PLAYWRIGHT_FULL_DOMAIN=bookworm.com
-export PLAYWRIGHT_APP_DOMAIN=mattermost.bookworm.com
-export PLAYWRIGHT_DEVICE_HOST=mattermost.bookworm.com
+export PLAYWRIGHT_FULL_DOMAIN=trixie.com
+export PLAYWRIGHT_APP_DOMAIN=mattermost.trixie.com
+export PLAYWRIGHT_DEVICE_HOST=mattermost.trixie.com
 export PLAYWRIGHT_DEVICE_USER=user
 export PLAYWRIGHT_DEVICE_PASSWORD=Password1
 export PLAYWRIGHT_SSH_USER=root

@@ -1,14 +1,14 @@
 local name = 'mattermost';
 local postgresql = '15-bullseye';
-local platform = '26.08.01';
+local platform = '26.12.01';
 local playwright = 'mcr.microsoft.com/playwright:v1.48.2-jammy';
 local store_publisher = 'stable-346';
 local mattermost = '12.0.1-3-syncloud';
 local python = '3.12-slim-bookworm';
 local golang = '1.25';
 local debian = 'bookworm-slim';
-local distro_default = 'bookworm';
-local distros = ['bookworm'];
+local distro_default = 'trixie';
+local distros = ['trixie', 'bookworm'];
 
 local platform_image(distro) =
   'syncloud/platform-' + distro + ':' + platform;
